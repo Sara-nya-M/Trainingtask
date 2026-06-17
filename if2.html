@@ -1,0 +1,27 @@
+<html>
+    <body>
+        <button onclick="handleclick()">Click me to see if you can drive</button><br><br>
+        <p id="result" style="color: Navygreen; font-size: 20px;">Result will be displayed here.</p>
+        <script>
+            function  handleclick(){
+                let x = prompt("Please enter a number:");
+                if (x >= 10 && x <= 50){
+                    console.log("x is between 10 and 50");
+                    document.getElementById('result').textContent = "x is between 10 and 50";
+                }
+                else if (x >=50 && x <= 100){
+                    console.log("x is between 50 and 100");
+                    document.getElementById('result').textContent = "x is between 50 and 100";
+                }
+                else if(x>=100) {
+                    console.log("x is greater than 100");
+                    document.getElementById('result').textContent = "x is greater than 100";
+                }
+                else{
+                    console.log("x is less than 10");
+                    document.getElementById('result').textContent = "x is less than 10";  
+                }
+            }
+        </script>
+    </body>
+</html>

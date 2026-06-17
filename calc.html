@@ -1,0 +1,42 @@
+<html>
+    <title>Simple Calculator</title>
+    <body>
+        
+        <h1 style="text-align: center; color: beige; background-color: pink; font-family:cursive;">Simple Calculator</h1>
+        <p>Click me to add two numbers</p>
+        <button onclick="Add()">➕</button><br><br>
+        <p>Click me to subtract two numbers</p>
+        <button onclick="Subtract()">➖</button><br><br>
+        <p>Click me to multiply two numbers</p>
+        <button onclick="Multiply()">✖️</button><br><br>
+        <p>Click me to divide two numbers</p>
+        <button onclick="Divide()">➗</button><br><br>
+    </body>
+    <script>
+        function Add(){
+            var n1 = 5 ;
+            var n2 = 10 ;
+            var Sum =  n1 + n2 ;
+            alert("sum of two numbers is: " + Sum);
+        }
+        function Subtract(){
+            var n1 = 5 ;
+            var n2 = 10 ;
+            var Difference = n1 - n2 ;
+            alert("difference of two numbers is: " + Difference);
+        }
+        function Multiply(){
+            var n1 = 5 ;
+            var n2 = 10 ;
+            var Product = n1 * n2 ;
+            alert("product of two numbers is: " + Product);
+        }
+        function Divide(){
+            var n1 = 5 ;
+            var n2 = 10 ;
+            var Quotient = n1 / n2 ;
+            alert("quotient of two numbers is: " + Quotient);
+        }
+    </script>
+    <h1 style="text-align: center; color:white; background-color: green; font-family:cursive;">Thank you for using my calculator</h1>
+</html>
